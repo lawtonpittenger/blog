@@ -1,0 +1,9 @@
+<nav class="nav">
+  <a class="nav-brand" href="{{ '/' | relative_url }}">lawton@portfolio:~$</a>
+  <div class="nav-links">
+    <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} class="active"{% endif %}>home</a>
+    <a href="{{ '/blog/' | relative_url }}"{% if page.url contains '/blog/' %} class="active"{% endif %}>blog</a>
+    <a href="{{ '/work/' | relative_url }}"{% if page.url contains '/work/' %} class="active"{% endif %}>work</a>
+    <a href="{{ '/about/' | relative_url }}"{% if page.url contains '/about/' %} class="active"{% endif %}>about</a>
+  </div>
+</nav>

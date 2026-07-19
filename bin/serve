@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+# Local preview: builds and serves the site at http://localhost:4000,
+# rebuilding on file changes. See CLAUDE.md for the full dev/prod workflow.
+set -euo pipefail
+cd "$(dirname "$0")/.."
+export PATH="/opt/homebrew/opt/ruby/bin:$PATH"
+export RUBYOPT="-r$(pwd)/bin/ruby_compat_shim.rb"
+bundle exec jekyll serve --livereload "$@"

@@ -1,0 +1,10 @@
+---
+layout: default
+---
+<h1>{{ page.title }}{% if page.type %}<span class="entry-tag">{{ page.type }}</span>{% endif %}</h1>
+<p class="entry-date">
+  {% if page.date %}{{ page.date | date: "%B %Y" }}{% endif %}
+  {% if page.venue %} · {{ page.venue }}{% endif %}
+</p>
+{{ content }}
+{% if page.url %}<p><a href="{{ page.url }}">{{ page.url }}</a></p>{% endif %}

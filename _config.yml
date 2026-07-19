@@ -1,0 +1,61 @@
+# Explicitly no gem-based theme: the github-pages gem defaults to
+# jekyll-theme-primer otherwise, which leaks an unused style.css into the
+# build even though our own _layouts/_includes/assets fully replace it.
+theme: null
+
+title: Lawton Pittenger
+tagline: Cloud Security @ AWS
+description: >-
+  Portfolio and blog for Lawton Pittenger — cloud security work at AWS,
+  public talks and workshops, and occasional writing.
+url: "https://lawtonpittenger.com"
+baseurl: ""
+
+author:
+  name: Lawton Pittenger
+  github: lawtonpittenger
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+
+permalink: /blog/:title/
+
+collections:
+  work:
+    output: true
+    permalink: /work/:path/
+
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+  - scope:
+      path: ""
+      type: "work"
+    values:
+      layout: "work"
+  - scope:
+      path: ""
+    values:
+      layout: "page"
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - CLAUDE.md
+  - prompt.md
+  - bin/
+  - docs/
+  - .claude/
+  - _legacy-site-backup/
+  - node_modules/

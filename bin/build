@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+# One-off production-style build into _site/, no server. Useful to sanity
+# check the site renders before pushing. See CLAUDE.md for the dev/prod
+# workflow.
+set -euo pipefail
+cd "$(dirname "$0")/.."
+export PATH="/opt/homebrew/opt/ruby/bin:$PATH"
+export RUBYOPT="-r$(pwd)/bin/ruby_compat_shim.rb"
+bundle exec jekyll build "$@"

@@ -1,0 +1,15 @@
+_legacy-site-backup/
+prompt.md
+
+# Jekyll
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.bundle/
+vendor/
+
+# macOS
+.DS_Store
+
+# rbenv (not used long-term, but harmless if present)
+.ruby-version
