@@ -15,5 +15,5 @@ permalink: /blog/
   {% endfor %}
 </ul>
 {% else %}
-<p class="empty-note">No posts yet — first one's coming soon.</p>
+<p class="empty-note">No posts yet. The first one is coming soon.</p>
 {% endif %}

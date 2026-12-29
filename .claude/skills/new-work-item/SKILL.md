@@ -25,7 +25,7 @@ training), which matters for his SANS facilitator application.
    ---
    title: "Talk/Workshop/Repo Title Here"
    date: YYYY-MM-DD          # exact day not critical, sorts by this
-   type: talk                 # talk | workshop | aws-sample | publication | training
+   type: talk                 # aws-blog | workshop | talk | training | guide | sample-code
    venue: "AWS re:Invent 2026" # optional — conference/event name
    url: "https://..."          # optional — primary external link
    ---

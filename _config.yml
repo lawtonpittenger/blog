@@ -4,10 +4,10 @@
 theme: null
 
 title: Lawton Pittenger
-tagline: Cloud Security @ AWS
+tagline: Network Security @ AWS
 description: >-
-  Portfolio and blog for Lawton Pittenger — cloud security work at AWS,
-  public talks and workshops, and occasional writing.
+  Lawton Pittenger leads network security go-to-market at AWS. Public
+  talks, workshops, blog posts and open-source work.
 url: "https://lawtonpittenger.com"
 baseurl: ""
 
